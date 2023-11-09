@@ -1,0 +1,1 @@
+-`INTRAGENIC_DUPLICATION` and `INTRAGENIC_LOSS` are used in the germline settings. Currently these are mapped to `UNKNOWN`, consistent with the  Python Annotator (https://github.com/oncokb/oncokb-annotator/issues/183)
